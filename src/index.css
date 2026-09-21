@@ -1,0 +1,186 @@
+/* ============================================================
+   匠卫 设计系统（Design Tokens）
+   品牌色提取自 logo：青绿 / 深墨绿 / 鎏金
+   ============================================================ */
+:root {
+  /* 品牌色 */
+  --jw-ink: #04373a;          /* 深墨绿 · 主文字 / 深色章节背景 */
+  --jw-teal: #3f9990;         /* 青绿 · 主强调色 */
+  --jw-teal-deep: #0f5c57;    /* 青绿深一档 · 悬停 */
+  --jw-teal-light: #7fc9c0;   /* 浅青绿 · 深色背景上的强调 */
+  --jw-gold: #c09358;         /* 鎏金 · 次强调 / 非遗点缀 */
+
+  /* 中性色 */
+  --jw-bg: #f6f6f4;           /* 暖白 · 页面主背景 */
+  --jw-bg-soft: #ffffff;      /* 纯白 · 卡片 / 章节 */
+  --jw-gray: #86868b;         /* Apple 灰 · 次要文字 */
+  --jw-gray-light: #d2d2d7;   /* 极淡灰 · 分隔线 */
+  --jw-line: rgba(4, 55, 58, 0.12);
+
+  /* 字体 */
+  --font-sans: 'Noto Sans SC', -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --font-display: 'Space Grotesk', 'Noto Sans SC', -apple-system, sans-serif;
+
+  /* 布局 */
+  --max-w: 1200px;
+  --nav-h: 64px;
+
+  color-scheme: light;
+}
+
+/* ---------- Reset ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--jw-ink);
+  background: var(--jw-bg);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+::selection {
+  background: var(--jw-teal);
+  color: #fff;
+}
+
+/* ---------- 通用排版工具 ---------- */
+.container {
+  width: 100%;
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* 章节通用标题区 */
+.section-head {
+  text-align: center;
+  margin-bottom: 64px;
+}
+
+.section-kicker {
+  font-family: var(--font-display);
+  font-size: 14px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--jw-teal);
+  margin-bottom: 16px;
+}
+
+.section-title {
+  font-size: clamp(32px, 5vw, 56px);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  line-height: 1.15;
+}
+
+.section-sub {
+  margin-top: 20px;
+  font-size: 19px;
+  color: var(--jw-gray);
+  max-width: 640px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* 深色章节上的标题变体 */
+.section-head.dark .section-kicker {
+  color: var(--jw-teal-light);
+}
+.section-head.dark .section-title {
+  color: #fff;
+}
+.section-head.dark .section-sub {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+/* ---------- 图片占位框 ---------- */
+.image-slot {
+  width: 100%;
+  height: 100%;
+  min-height: 240px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border: 1.5px dashed var(--jw-gray-light);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.5);
+  color: var(--jw-gray);
+  font-size: 14px;
+  text-align: center;
+  padding: 24px;
+}
+.image-slot.dark {
+  border-color: rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.04);
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* ---------- 大数字统计（Apple 式） ---------- */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: clamp(32px, 6vw, 96px);
+  flex-wrap: wrap;
+  margin-top: 56px;
+}
+.stat {
+  text-align: center;
+}
+.stat-num {
+  font-family: var(--font-display);
+  font-size: clamp(36px, 5vw, 56px);
+  font-weight: 700;
+  color: var(--jw-teal);
+  letter-spacing: 0.01em;
+  line-height: 1;
+}
+.stat-label {
+  margin-top: 12px;
+  font-size: 15px;
+  color: var(--jw-gray);
+  max-width: 200px;
+}
+.stat-num.dark {
+  color: var(--jw-teal-light);
+}
+.stat-label.dark {
+  color: rgba(255, 255, 255, 0.7);
+}

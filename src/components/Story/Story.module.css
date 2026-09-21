@@ -1,0 +1,71 @@
+.section {
+  background: #fff;
+  padding: 120px 0;
+}
+
+.beats {
+  max-width: 760px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.beat {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--jw-line);
+}
+
+.beat:last-child {
+  border-bottom: none;
+}
+
+.no {
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--jw-gold);
+  flex-shrink: 0;
+  padding-top: 4px;
+}
+
+.text {
+  font-size: 18px;
+  line-height: 1.7;
+  color: var(--jw-ink);
+}
+
+.team {
+  margin-top: 72px;
+  text-align: center;
+  max-width: 640px;
+  margin-left: auto;
+  margin-right: auto;
+  background: var(--jw-bg);
+  border: 1px solid var(--jw-line);
+  border-radius: 24px;
+  padding: 40px 32px;
+}
+
+.teamTitle {
+  font-size: 14px;
+  letter-spacing: 0.12em;
+  color: var(--jw-teal);
+}
+
+.teamDesc {
+  margin-top: 16px;
+  font-size: 17px;
+  color: var(--jw-gray);
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 80px 0;
+  }
+}

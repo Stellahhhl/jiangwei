@@ -1,0 +1,145 @@
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--jw-bg);
+  padding: calc(var(--nav-h) + 24px) 24px 40px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* 产品悬浮舞台 */
+.stage {
+  position: relative;
+  width: min(340px, 60vw);
+  height: min(420px, 70vw);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.halo {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 82%;
+  height: 82%;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 50% 45%,
+    rgba(63, 153, 144, 0.16) 0%,
+    rgba(63, 153, 144, 0.06) 40%,
+    transparent 70%
+  );
+  filter: blur(2px);
+}
+
+.cup {
+  position: relative;
+  z-index: 2;
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 30px 40px rgba(4, 55, 58, 0.18));
+}
+
+/* UV 底座蓝光 */
+.uvGlow {
+  position: absolute;
+  left: 50%;
+  bottom: 6%;
+  transform: translateX(-50%);
+  width: 55%;
+  height: 22px;
+  border-radius: 50%;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(64, 156, 255, 0.5) 0%,
+    rgba(63, 153, 144, 0.28) 45%,
+    transparent 72%
+  );
+  filter: blur(6px);
+  z-index: 1;
+}
+
+.title {
+  font-size: clamp(56px, 12vw, 120px);
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  color: var(--jw-ink);
+}
+
+.subtitle {
+  margin-top: 20px;
+  font-size: clamp(18px, 2.6vw, 26px);
+  font-weight: 500;
+  color: var(--jw-ink);
+  letter-spacing: 0.02em;
+}
+
+.tags {
+  margin-top: 28px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.tags li {
+  font-size: 13px;
+  color: var(--jw-teal-deep);
+  background: rgba(63, 153, 144, 0.1);
+  border: 1px solid rgba(63, 153, 144, 0.22);
+  padding: 6px 16px;
+  border-radius: 980px;
+}
+
+.cta {
+  margin-top: 36px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.btnPrimary,
+.btnGhost {
+  display: inline-flex;
+  align-items: center;
+  padding: 13px 30px;
+  border-radius: 980px;
+  font-size: 16px;
+  font-weight: 500;
+  transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.btnPrimary {
+  background: var(--jw-teal);
+  color: #fff;
+}
+
+.btnPrimary:hover {
+  background: var(--jw-teal-deep);
+  transform: translateY(-1px);
+}
+
+.btnGhost {
+  color: var(--jw-teal);
+  border: 1px solid var(--jw-teal);
+  background: transparent;
+}
+
+.btnGhost:hover {
+  background: rgba(63, 153, 144, 0.08);
+  transform: translateY(-1px);
+}

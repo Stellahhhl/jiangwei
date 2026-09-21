@@ -1,0 +1,130 @@
+.section {
+  background: #fff;
+  padding: 120px 0;
+}
+
+.scenes {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.scene {
+  background: var(--jw-bg);
+  border: 1px solid var(--jw-line);
+  border-radius: 20px;
+  padding: 32px 24px;
+  text-align: center;
+}
+
+.sceneIcon {
+  color: var(--jw-teal);
+}
+
+.sceneTitle {
+  margin-top: 16px;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.sceneDesc {
+  margin-top: 8px;
+  font-size: 14px;
+  color: var(--jw-gray);
+  line-height: 1.6;
+}
+
+.services {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.serviceTag {
+  font-size: 14px;
+  color: var(--jw-teal-deep);
+  background: rgba(63, 153, 144, 0.1);
+  border: 1px solid rgba(63, 153, 144, 0.22);
+  padding: 8px 20px;
+  border-radius: 999px;
+}
+
+.modelWrap {
+  margin-top: 64px;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.model {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.modelItem {
+  background: var(--jw-bg);
+  border: 1px solid var(--jw-line);
+  border-radius: 20px;
+  padding: 28px 20px;
+  text-align: center;
+}
+
+.modelTitle {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.modelDesc {
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--jw-gray);
+}
+
+.price {
+  background: var(--jw-ink);
+  border-radius: 20px;
+  padding: 36px 32px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.priceNum {
+  font-family: var(--font-display);
+  font-size: 52px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1;
+}
+
+.priceUnit {
+  margin-top: 6px;
+  color: var(--jw-teal-light);
+  font-size: 15px;
+}
+
+.priceNote {
+  margin-top: 16px;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+@media (max-width: 768px) {
+  .scenes {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .modelWrap {
+    grid-template-columns: 1fr;
+  }
+  .model {
+    grid-template-columns: 1fr;
+  }
+  .section {
+    padding: 80px 0;
+  }
+}

@@ -1,0 +1,76 @@
+.section {
+  background: var(--jw-bg);
+  padding: 120px 0;
+}
+
+.tableWrap {
+  overflow-x: auto;
+  border-radius: 20px;
+  border: 1px solid var(--jw-line);
+  background: #fff;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 560px;
+}
+
+.table th,
+.table td {
+  padding: 20px 16px;
+  text-align: center;
+  font-size: 15px;
+}
+
+.table thead th {
+  font-weight: 700;
+  border-bottom: 1px solid var(--jw-line);
+  color: var(--jw-ink);
+}
+
+.labelCol {
+  text-align: left !important;
+  font-weight: 500;
+  color: var(--jw-gray);
+  padding-left: 24px !important;
+}
+
+.highlightHead,
+.highlightCell {
+  background: rgba(63, 153, 144, 0.08);
+}
+
+.highlightHead {
+  color: var(--jw-teal-deep) !important;
+}
+
+.table tbody tr + tr td {
+  border-top: 1px solid var(--jw-line);
+}
+
+.mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.yes {
+  color: var(--jw-teal);
+}
+
+.partial {
+  color: var(--jw-gold);
+}
+
+.no {
+  color: var(--jw-gray-light);
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 80px 0;
+  }
+}

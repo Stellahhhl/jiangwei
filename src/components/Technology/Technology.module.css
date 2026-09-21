@@ -1,0 +1,123 @@
+.section {
+  background: var(--jw-ink);
+  padding: 120px 0;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+
+/* 顶部微光 */
+.section::before {
+  content: '';
+  position: absolute;
+  top: -20%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 720px;
+  height: 480px;
+  background: radial-gradient(
+    circle,
+    rgba(63, 153, 144, 0.22) 0%,
+    rgba(63, 153, 144, 0.06) 50%,
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+.modules {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 88px;
+  position: relative;
+}
+
+.module {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+  padding: 36px 28px;
+}
+
+.no {
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--jw-teal-light);
+}
+
+.en {
+  margin-top: 16px;
+  font-family: var(--font-display);
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.title {
+  margin-top: 10px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.desc {
+  margin-top: 14px;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.7;
+}
+
+.explodeWrap {
+  position: relative;
+}
+
+.explodeChain {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 40px;
+}
+
+.explodeItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.arrow {
+  font-style: normal;
+  color: var(--jw-teal-light);
+  font-size: 14px;
+}
+
+.slot {
+  width: 100%;
+  max-height: 520px;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 24px;
+  padding: 28px;
+}
+
+.closing {
+  margin-top: 72px;
+  text-align: center;
+  font-size: clamp(22px, 3vw, 32px);
+  font-weight: 700;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .modules {
+    grid-template-columns: 1fr;
+  }
+  .section {
+    padding: 80px 0;
+  }
+}

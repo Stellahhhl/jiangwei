@@ -1,0 +1,167 @@
+.section {
+  background: #eef5f4;
+  padding: 120px 0;
+}
+
+.layers {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+
+.layer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.reverse {
+  direction: rtl;
+}
+.reverse > * {
+  direction: ltr;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.no {
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--jw-teal);
+}
+
+.en {
+  margin-top: 12px;
+  font-family: var(--font-display);
+  font-size: 15px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--jw-gray);
+}
+
+.title {
+  margin-top: 12px;
+  font-size: clamp(28px, 3.4vw, 40px);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.desc {
+  margin-top: 16px;
+  font-size: 17px;
+  color: var(--jw-gray);
+  max-width: 420px;
+  line-height: 1.7;
+}
+
+.tags {
+  margin-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tags li {
+  font-size: 13px;
+  color: var(--jw-teal-deep);
+  background: rgba(63, 153, 144, 0.1);
+  border: 1px solid rgba(63, 153, 144, 0.22);
+  padding: 6px 14px;
+  border-radius: 999px;
+}
+
+.visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.slot {
+  width: 100%;
+  max-width: 340px;
+  margin: 0 auto;
+  max-height: 460px;
+  object-fit: contain;
+}
+
+/* 三款材质并排 */
+.cups {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 24px;
+}
+
+.cupFigure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.cupImg {
+  height: 220px;
+  object-fit: contain;
+  filter: drop-shadow(0 18px 24px rgba(4, 55, 58, 0.14));
+}
+
+.cupFigure figcaption {
+  font-size: 14px;
+  color: var(--jw-gray);
+}
+
+/* 三层重组 */
+.combine {
+  margin-top: 96px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  font-size: clamp(22px, 3vw, 34px);
+  font-weight: 700;
+}
+
+.combine b {
+  color: var(--jw-gold);
+  font-weight: 600;
+}
+
+.combine i {
+  font-style: normal;
+  color: var(--jw-gray-light);
+}
+
+.combineResult {
+  color: #fff;
+  background: var(--jw-teal);
+  padding: 8px 24px;
+  border-radius: 999px;
+}
+
+.combineSub {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 16px;
+  color: var(--jw-gray);
+}
+
+@media (max-width: 768px) {
+  .layer {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .reverse {
+    direction: ltr;
+  }
+  .section {
+    padding: 80px 0;
+  }
+}
