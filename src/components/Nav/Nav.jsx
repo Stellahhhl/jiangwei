@@ -24,7 +24,7 @@ export default function Nav() {
     <header className={`${styles.nav} ${scrolled ? styles.scrolled : ''}`}>
       <div className={styles.inner}>
         <a href="#top" className={styles.brand}>
-          <img src="/logo.png" alt="匠卫 logo" className={styles.logo} />
+          <img src={import.meta.env.BASE_URL + 'logo.png'} alt="匠卫 logo" className={styles.logo} />
           <span className={styles.brandName}>匠卫</span>
         </a>
 

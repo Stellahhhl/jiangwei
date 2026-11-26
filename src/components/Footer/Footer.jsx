@@ -14,7 +14,7 @@ export default function Footer() {
     <footer className={styles.footer}>
       <div className={styles.inner}>
         <div className={styles.brand}>
-          <img src="/logo.png" alt="匠卫 logo" className={styles.logo} />
+          <img src={import.meta.env.BASE_URL + 'logo.png'} alt="匠卫 logo" className={styles.logo} />
           <div>
             <p className={styles.name}>匠卫</p>
             <p className={styles.tagline}>重新定义口腔卫生的最后一厘米。</p>

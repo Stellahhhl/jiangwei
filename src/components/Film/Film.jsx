@@ -17,13 +17,13 @@ export default function Film() {
             {/* 使用原生 controls，保证点击播放即带声音；音量/全屏由浏览器原生控件提供 */}
             <video
               className={styles.video}
-              poster="/video-poster.jpg"
+              poster={import.meta.env.BASE_URL + 'video-poster.jpg'}
               controls
               muted={false}
               preload="metadata"
               playsInline
             >
-              <source src="/promo.mp4" type="video/mp4" />
+              <source src={import.meta.env.BASE_URL + 'promo.mp4'} type="video/mp4" />
               您的浏览器不支持视频播放。
             </video>
           </div>
