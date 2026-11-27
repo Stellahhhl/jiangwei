@@ -184,3 +184,47 @@ button {
 .stat-label.dark {
   color: rgba(255, 255, 255, 0.7);
 }
+
+@media (max-width: 768px) {
+  .container {
+    padding-inline: 16px;
+  }
+
+  main section[id] {
+    scroll-margin-top: calc(var(--nav-h) + 8px);
+  }
+
+  main #top {
+    scroll-margin-top: 0;
+  }
+
+  .section-head {
+    margin-bottom: 36px;
+  }
+
+  .section-sub {
+    margin-top: 14px;
+    font-size: 16px;
+  }
+}
+
+/* 鼠标悬停时突出当前文字块 */
+@media (hover: hover) and (pointer: fine) {
+  main :where(h1, h2, h3, h4, h5, h6, p, blockquote, li, th, td, span, dt, dd):not([aria-hidden]) {
+    transition: translate 220ms ease-out, text-shadow 220ms ease-out;
+  }
+
+  main :where(h1, h2, h3, h4, h5, h6, p, blockquote, li, th, td, span, dt, dd):not([aria-hidden]):hover {
+    text-shadow: 0 0 0.55em color-mix(in srgb, currentColor 32%, transparent);
+  }
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  main :where(h1, h2, h3, h4, h5, h6):hover {
+    translate: 0 -4px;
+  }
+
+  main :where(p, blockquote, li, dt, dd):hover:not(:has(:is(p, ul, ol, h3, h4))) {
+    translate: 0 -2px;
+  }
+}

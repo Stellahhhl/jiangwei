@@ -19,6 +19,7 @@
 /* 产品悬浮舞台 */
 .stage {
   position: relative;
+  perspective: 800px;
   width: min(340px, 60vw);
   height: min(420px, 70vw);
   display: flex;
@@ -45,6 +46,7 @@
 
 .cup {
   position: relative;
+  pointer-events: none;
   z-index: 2;
   max-height: 100%;
   max-width: 100%;
@@ -142,4 +144,37 @@
 .btnGhost:hover {
   background: rgba(63, 153, 144, 0.08);
   transform: translateY(-1px);
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 100svh;
+    padding: calc(var(--nav-h) + 24px) 16px 32px;
+  }
+
+  .stage {
+    width: min(300px, 74vw);
+    height: min(340px, 72vw);
+    margin-bottom: 24px;
+  }
+
+  .tags {
+    margin-top: 20px;
+    gap: 6px;
+  }
+
+  .tags li {
+    padding-inline: 10px;
+  }
+
+  .cta {
+    margin-top: 24px;
+    gap: 10px;
+  }
+
+  .btnPrimary,
+  .btnGhost {
+    min-height: 44px;
+    padding: 10px 16px;
+  }
 }
